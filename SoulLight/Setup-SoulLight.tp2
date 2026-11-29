@@ -1,0 +1,234 @@
+BACKUP ~SoulLight/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v3.08~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~SoulLight/tra/schinese/gamesl.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~SoulLight/lib/fl#add_kit_ee.tpa~
+
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~SoulLight~
+
+//宗派可用武器(clasweap.2da)
+~SoulLight 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~SoulLight 0 0 0 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+
+//宗派属性要求(abclasrq.2da)
+~SoulLight 15 15 15 15 15 15~
+
+//宗派属性修正(abclsmod.2da)
+~SoulLight 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcdsrq.2da)
+~SoulLight 0 0 0 0 0 0~
+
+//宗派转职要求2(abdcscrq.2da)
+~SoulLight 0 0 0 0 0 0~
+
+//宗派可选阵营(alignmnt.2da)
+~SoulLight 1 0 0 0 0 0 0 0 0~
+
+//宗派可转职业(dualclas.2da)
+~SoulLight 0 0 0 0 0 0~
+
+//特殊能力2da位置(clabdrd)
+~SoulLight\2da\clabsl.2DA~
+
+//适用种族(k_d_h)
+~K_P_H~
+
+//禁用物品及职业类型(kitlist)
+~0x00004000 6~
+
+//高等级能力2DA文件名称(ludrd)
+~sl~
+
+//TOB初始装备
+~* * * BAG29 * * * * * * * * * * * * * * * *~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = SoulLight END
+END
+
+COPY ~SoulLight/spells/slb1.spl~      ~override/slb1.spl~
+
+COPY ~SoulLight/spells/slb2.spl~      ~override/slb2.spl~
+
+COPY ~SoulLight/spells/spinsl1.spl~      ~override/spinsl1.spl~
+SAY NAME1 @50101
+SAY UNIDENTIFIED_DESC @50102 
+
+COPY ~SoulLight/spells/spinsl2.spl~      ~override/spinsl2.spl~
+SAY NAME1 @50103
+SAY UNIDENTIFIED_DESC @50104
+
+COPY ~SoulLight/spells/spinsl3.spl~      ~override/spinsl3.spl~
+SAY NAME1 @50105
+SAY UNIDENTIFIED_DESC @50106
+
+COPY ~SoulLight/spells/sl101.spl~      ~override/sl101.spl~
+SAY NAME1 @50801
+SAY UNIDENTIFIED_DESC @51801
+
+COPY ~SoulLight/spells/sl201.spl~      ~override/sl201.spl~
+SAY NAME1 @50802
+SAY UNIDENTIFIED_DESC @51802
+
+COPY ~SoulLight/spells/sl301.spl~      ~override/sl301.spl~
+SAY NAME1 @50803
+SAY UNIDENTIFIED_DESC @51803
+
+COPY ~SoulLight/spells/sl401.spl~      ~override/sl401.spl~
+SAY NAME1 @50804
+SAY UNIDENTIFIED_DESC @51804
+
+COPY ~SoulLight/spells/sl402.spl~      ~override/sl402.spl~
+SAY NAME1 @50805
+SAY UNIDENTIFIED_DESC @51805
+
+COPY ~SoulLight/spells/sl403.spl~      ~override/sl403.spl~
+SAY NAME1 @50806
+SAY UNIDENTIFIED_DESC @51806
+
+
+COPY ~SoulLight/spells/spprsl1.spl~      ~override/spprsl1.spl~
+SAY NAME1 @50001
+SAY UNIDENTIFIED_DESC @50002
+
+COPY ~SoulLight/spells/spprsl2.spl~      ~override/spprsl2.spl~
+SAY NAME1 @50003
+SAY UNIDENTIFIED_DESC @50004
+
+COPY ~SoulLight/spells/spprsl3.spl~      ~override/spprsl3.spl~
+SAY NAME1 @50005
+SAY UNIDENTIFIED_DESC @50006
+
+COPY ~SoulLight/spells/spprsl4.spl~      ~override/spprsl4.spl~
+SAY NAME1 @50007
+SAY UNIDENTIFIED_DESC @50008
+
+COPY ~SoulLight/spells/spprsl4a.spl~      ~override/spprsl4a.spl~
+SAY NAME1 @50007
+SAY UNIDENTIFIED_DESC @50008
+
+
+COPY ~SoulLight/spells/slg01.spl~      ~override/slg01.spl~
+SAY NAME1 @59101
+SAY UNIDENTIFIED_DESC @59201
+
+COPY ~SoulLight/spells/slg01a.spl~      ~override/slg01a.spl~
+
+COPY ~SoulLight/spells/slg01b.spl~      ~override/slg01b.spl~
+
+COPY ~SoulLight/spells/slg01c.spl~      ~override/slg01c.spl~
+
+COPY ~SoulLight/spells/slg02.spl~      ~override/slg02.spl~
+SAY NAME1 @59102
+SAY UNIDENTIFIED_DESC @59202
+
+COPY ~SoulLight/spells/slg03.spl~      ~override/slg03.spl~
+SAY NAME1 @59103
+SAY UNIDENTIFIED_DESC @59203
+
+COPY ~SoulLight/spells/slg04.spl~      ~override/slg04.spl~
+SAY NAME1 @59104
+SAY UNIDENTIFIED_DESC @59204
+
+COPY ~SoulLight/spells/slg04a.spl~      ~override/slg04a.spl~
+SAY NAME1 @59003
+SAY UNIDENTIFIED_DESC @59004
+
+COPY ~SoulLight/spells/slg05.spl~      ~override/slg05.spl~
+SAY NAME1 @59105
+SAY UNIDENTIFIED_DESC @59205 
+
+COPY ~SoulLight/spells/slg06.spl~      ~override/slg06.spl~
+SAY NAME1 @59106
+SAY UNIDENTIFIED_DESC @59206
+
+COPY ~SoulLight/spells/slg06a.spl~      ~override/slg06a.spl~
+
+COPY ~SoulLight/spells/slg07.spl~      ~override/slg07.spl~
+SAY NAME1 @59107
+SAY UNIDENTIFIED_DESC @59207 
+
+COPY ~SoulLight/spells/slg08.spl~      ~override/slg08.spl~
+SAY NAME1 @59108
+SAY UNIDENTIFIED_DESC @59208
+
+COPY ~SoulLight/spells/slg09.spl~      ~override/slg09.spl~
+SAY NAME1 @59109
+SAY UNIDENTIFIED_DESC @59209
+
+COPY ~SoulLight/spells/slg9a.spl~      ~override/slg9a.spl~
+
+COPY ~SoulLight/spells/slg10.spl~      ~override/slg10.spl~
+SAY NAME1 @59110
+SAY UNIDENTIFIED_DESC @59210
+
+
+COPY ~SoulLight/spells/sly1a.spl~      ~override/sly1a.spl~
+
+COPY ~SoulLight/spells/sly1b.spl~      ~override/sly1b.spl~
+
+COPY ~SoulLight/spells/sly1c.spl~      ~override/sly1c.spl~
+
+COPY ~SoulLight/spells/sly100.spl~      ~override/sly100.spl~
+SAY NAME1 @56000
+SAY UNIDENTIFIED_DESC @56001
+
+COPY ~SoulLight/spells/sly101.spl~      ~override/sly101.spl~
+SAY NAME1 @56002
+SAY UNIDENTIFIED_DESC @56003
+
+COPY ~SoulLight/spells/sly102.spl~      ~override/sly102.spl~
+SAY NAME1 @56004
+SAY UNIDENTIFIED_DESC @56005
+
+COPY ~SoulLight/spells/sly103.spl~      ~override/sly103.spl~
+SAY NAME1 @56006
+SAY UNIDENTIFIED_DESC @56007
+
+
+COPY ~SoulLight/items~ ~override~
+
+COPY ~SoulLight/items/sly101.itm~       ~override/sly101.itm~
+SAY NAME2 @56002
+SAY IDENTIFIED_DESC @56003
+
+COPY ~SoulLight/items/sly102.itm~       ~override/sly102.itm~
+SAY NAME2 @56004
+SAY IDENTIFIED_DESC @56005
+
+COPY ~SoulLight/items/sly103.itm~       ~override/sly103.itm~
+SAY NAME2 @56006
+SAY IDENTIFIED_DESC @56007
+
+COPY ~SoulLight/items/sla1.itm~       ~override/sla1.itm~
+SAY NAME2 @59001
+SAY IDENTIFIED_DESC @59002
+
+COPY ~SoulLight/eff~ ~override~
+
+COPY ~SoulLight/2da~ ~override~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
