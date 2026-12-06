@@ -3,7 +3,7 @@ AUTHOR ~q0102030201q~
 
 README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
 
-VERSION ~v3.08~
+VERSION ~v3.09~
 
 AUTO_EVAL_STRINGS
 
@@ -163,8 +163,6 @@ SAY UNIDENTIFIED_DESC @59205
 COPY ~SoulLight/spells/slg06.spl~      ~override/slg06.spl~
 SAY NAME1 @59106
 SAY UNIDENTIFIED_DESC @59206
-
-COPY ~SoulLight/spells/slg06a.spl~      ~override/slg06a.spl~
 
 COPY ~SoulLight/spells/slg07.spl~      ~override/slg07.spl~
 SAY NAME1 @59107
