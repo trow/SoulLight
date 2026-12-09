@@ -3,7 +3,7 @@ AUTHOR ~q0102030201q~
 
 README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
 
-VERSION ~v3.09~
+VERSION ~v3.10~
 
 AUTO_EVAL_STRINGS
 
@@ -68,9 +68,13 @@ ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
  LAF fl#add_kit_ee STR_VAR kit_name = SoulLight END
 END
 
+//被动//
+
 COPY ~SoulLight/spells/slb1.spl~      ~override/slb1.spl~
 
 COPY ~SoulLight/spells/slb2.spl~      ~override/slb2.spl~
+
+//技能//
 
 COPY ~SoulLight/spells/spinsl1.spl~      ~override/spinsl1.spl~
 SAY NAME1 @50101
@@ -108,18 +112,31 @@ COPY ~SoulLight/spells/sl403.spl~      ~override/sl403.spl~
 SAY NAME1 @50806
 SAY UNIDENTIFIED_DESC @51806
 
+//神术//
 
 COPY ~SoulLight/spells/spprsl1.spl~      ~override/spprsl1.spl~
 SAY NAME1 @50001
 SAY UNIDENTIFIED_DESC @50002
 
+COPY ~SoulLight/spells/sppr#sl1.spl~      ~override/sppr#sl1.spl~
+SAY NAME1 @50011
+SAY UNIDENTIFIED_DESC @50012
+
 COPY ~SoulLight/spells/spprsl2.spl~      ~override/spprsl2.spl~
 SAY NAME1 @50003
 SAY UNIDENTIFIED_DESC @50004
 
+COPY ~SoulLight/spells/sppr#sl2.spl~      ~override/sppr#sl2.spl~
+SAY NAME1 @50013
+SAY UNIDENTIFIED_DESC @50014
+
 COPY ~SoulLight/spells/spprsl3.spl~      ~override/spprsl3.spl~
 SAY NAME1 @50005
 SAY UNIDENTIFIED_DESC @50006
+
+COPY ~SoulLight/spells/sppr#sl3.spl~      ~override/sppr#sl3.spl~
+SAY NAME1 @50015
+SAY UNIDENTIFIED_DESC @50016
 
 COPY ~SoulLight/spells/spprsl4.spl~      ~override/spprsl4.spl~
 SAY NAME1 @50007
@@ -129,6 +146,11 @@ COPY ~SoulLight/spells/spprsl4a.spl~      ~override/spprsl4a.spl~
 SAY NAME1 @50007
 SAY UNIDENTIFIED_DESC @50008
 
+COPY ~SoulLight/spells/sppr#sl4.spl~      ~override/sppr#sl4.spl~
+SAY NAME1 @50017
+SAY UNIDENTIFIED_DESC @50018
+
+//高阶技能//
 
 COPY ~SoulLight/spells/slg01.spl~      ~override/slg01.spl~
 SAY NAME1 @59101
@@ -182,6 +204,7 @@ COPY ~SoulLight/spells/slg10.spl~      ~override/slg10.spl~
 SAY NAME1 @59110
 SAY UNIDENTIFIED_DESC @59210
 
+//灵印//
 
 COPY ~SoulLight/spells/sly1a.spl~      ~override/sly1a.spl~
 
@@ -206,7 +229,7 @@ SAY NAME1 @56006
 SAY UNIDENTIFIED_DESC @56007
 
 
-COPY ~SoulLight/items~ ~override~
+//物品//
 
 COPY ~SoulLight/items/sly101.itm~       ~override/sly101.itm~
 SAY NAME2 @56002
@@ -224,7 +247,12 @@ COPY ~SoulLight/items/sla1.itm~       ~override/sla1.itm~
 SAY NAME2 @59001
 SAY IDENTIFIED_DESC @59002
 
+
+//eff//
+
 COPY ~SoulLight/eff~ ~override~
+
+//2DA//
 
 COPY ~SoulLight/2da~ ~override~
 
